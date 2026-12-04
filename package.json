@@ -1,0 +1,24 @@
+{
+  "name": "@elnemer/devtool-ts-har-to-fetch-curl",
+  "version": "1.0.0",
+  "description": "Browser HAR to Fetch API & cURL Code Generator",
+  "type": "module",
+  "main": "index.mjs",
+  "bin": {
+    "devtool-ts-har-to-fetch-curl": "./index.mjs"
+  },
+  "scripts": {
+    "test": "node --test index.test.mjs",
+    "start": "node index.mjs"
+  },
+  "keywords": [
+    "developer-tools",
+    "cli",
+    "nodejs",
+    "typescript",
+    "devtools",
+    "devtool-ts-har-to-fetch-curl"
+  ],
+  "author": "Eng. Mahmoud Bek ElNemer <tt21913@gmail.com>",
+  "license": "MIT"
+}
